@@ -62,15 +62,23 @@ Smart Stay is a premium, high-performance Smart Home Administration Dashboard bu
 - `public/`: Static assets (images, icons, etc.).
 - `styles/`: Global CSS and Tailwind configurations.
 
-## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request or open an Issue.
+## 🔮 Future Scope: IoT Integration
+
+The Smart Stay ecosystem is designed for extensibility. Future development phases will focus on deep integration with physical IoT hardware:
+
+- **Custom IoT End Devices**: Developing dedicated hardware modules using **ESP32** and **Raspberry Pi** for specialized monitoring (air quality, precise energy metering).
+- **Edge Computing**: Implementing local data processing on edge devices to reduce latency and improve privacy.
+- **Unified Protocol Support**: Integration of **Matter** and **Zigbee** protocols for seamless compatibility with third-party smart devices.
+- **AI-Driven Automation**: Leveraging machine learning to predict user behavior and automate lighting, climate control, and security protocols.
+- **Mobile Companion App**: A dedicated mobile experience with push notifications for real-time hardware alerts.
+
 
 ## 📜 License
 
-- Design and Code &copy; 2026 [Anita Parmar](https://github.com/SubhoSphere)
+- Design and Code &copy; 2026 [Subhajit Mandal](https://github.com/SubhoSphere)
 - Licensed under the [MIT License](LICENSE).
 
 ---
 
-*Built with ❤️ for modern living.*
+*Built with ❤️ by SubhoSphere.*
