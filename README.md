@@ -2,7 +2,6 @@
 
 Smart Stay is a premium, high-performance Smart Home Administration Dashboard built with **Next.js 15**, **React 19**, and **Tailwind CSS**. It provides a sleek, responsive interface for monitoring and controlling smart home environments, managing security, and analyzing energy or device usage.
 
-![Smart Stay Dashboard Mockup](https://raw.githubusercontent.com/themewagon/smart-home/main/public/preview.png)
 
 ## ✨ Key Features
 
@@ -35,7 +34,7 @@ Smart Stay is a premium, high-performance Smart Home Administration Dashboard bu
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/themewagon/smart-home.git
+   git clone https://github.com/SubhoSphere/SmartStay.git
    cd smart-stay
    ```
 
@@ -69,9 +68,8 @@ Contributions are welcome! Please feel free to submit a Pull Request or open an 
 
 ## 📜 License
 
-- Design and Code &copy; 2026 [Anita Parmar](https://github.com/anitaparmar26) & [CodesCandy](https://codescandy.com/)
+- Design and Code &copy; 2026 [Anita Parmar](https://github.com/SubhoSphere)
 - Licensed under the [MIT License](LICENSE).
-- Distributed by [ThemeWagon](https://themewagon.com).
 
 ---
 
